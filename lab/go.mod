@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/1337-llama/QUIC-Research-and-Defense v0.0.0-00010101000000-000000000000
-	github.com/quic-go/quic-go v0.65.0
+	github.com/quic-go/quic-go v0.66.0
 )
 
 require (
