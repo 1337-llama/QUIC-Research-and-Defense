@@ -142,7 +142,7 @@ services:
   # Packet capture of the lab bridge: all UDP, plus TCP/443 for the HTTPS
   # fallback and the browser.
   capture:
-    image: nicolaka/netshoot:v0.16
+    image: nicolaka/netshoot:v0.17
     network_mode: host
     cap_add: [NET_ADMIN, NET_RAW]
     command: [tcpdump, -i, qrlab0, -U, -n, -w, /out/lab.pcap, "udp or (tcp and port 443)"]
