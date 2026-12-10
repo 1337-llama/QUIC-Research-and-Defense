@@ -4,7 +4,7 @@ Nightly results of the Docker detection lab: every reference detection scored ag
 
 ## Latest run
 
-2026-12-09 21:16 UTC, commit [`9493563`](https://github.com/1337-llama/QUIC-Research-and-Defense/commit/9493563567f0f40b9b6ed5724314084bc08642b5): gates passed. 76 sessions (25 malicious, 51 benign). [Workflow run](https://github.com/1337-llama/QUIC-Research-and-Defense/actions/runs/48405753054).
+2026-12-10 22:59 UTC, commit [`9493563`](https://github.com/1337-llama/QUIC-Research-and-Defense/commit/9493563567f0f40b9b6ed5724314084bc08642b5): gates passed. 75 sessions (25 malicious, 50 benign). [Workflow run](https://github.com/1337-llama/QUIC-Research-and-Defense/actions/runs/48666773947).
 
 | Detector | Precision | Recall | F1 | Recall change |
 |---|---:|---:|---:|---:|
@@ -18,7 +18,7 @@ Nightly results of the Docker detection lab: every reference detection scored ag
 
 ## Over time
 
-![Precision and recall per detector, last 14 runs](trend.svg)
+![Precision and recall per detector, last 15 runs](trend.svg)
 
 ## Recent runs
 
@@ -26,6 +26,7 @@ The table view of the chart's combined score, newest first.
 
 | Time (UTC) | Commit | Gates | Sessions | `(any)` precision | `(any)` recall | Run |
 |---|---|---|---:|---:|---:|---|
+| 2026-12-10 22:59 | [`9493563`](https://github.com/1337-llama/QUIC-Research-and-Defense/commit/9493563567f0f40b9b6ed5724314084bc08642b5) | passed | 75 | 1.000 | 1.000 | [log](https://github.com/1337-llama/QUIC-Research-and-Defense/actions/runs/48666773947) |
 | 2026-12-09 21:16 | [`9493563`](https://github.com/1337-llama/QUIC-Research-and-Defense/commit/9493563567f0f40b9b6ed5724314084bc08642b5) | passed | 76 | 1.000 | 1.000 | [log](https://github.com/1337-llama/QUIC-Research-and-Defense/actions/runs/48405753054) |
 | 2026-12-08 18:43 | [`9493563`](https://github.com/1337-llama/QUIC-Research-and-Defense/commit/9493563567f0f40b9b6ed5724314084bc08642b5) | passed | 79 | 1.000 | 1.000 | [log](https://github.com/1337-llama/QUIC-Research-and-Defense/actions/runs/48131835391) |
 | 2026-12-07 19:51 | [`9493563`](https://github.com/1337-llama/QUIC-Research-and-Defense/commit/9493563567f0f40b9b6ed5724314084bc08642b5) | passed | 77 | 1.000 | 1.000 | [log](https://github.com/1337-llama/QUIC-Research-and-Defense/actions/runs/47902386842) |
